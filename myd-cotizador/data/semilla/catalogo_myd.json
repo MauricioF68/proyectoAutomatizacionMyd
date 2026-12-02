@@ -1,0 +1,973 @@
+{
+ "_nota": "Datos ILUSTRATIVOS y ficticios para el curso. Reemplazar por las tarifas reales de MYD antes de producción.",
+ "reglas": {
+  "moneda": "USD",
+  "igv": "0.18",
+  "umbral_revision_usd": "2500",
+  "margen_minimo": "0.25",
+  "validez_dias": "15",
+  "descuento_maximo": "0.15"
+ },
+ "equipos": [
+  {
+   "codigo": "variador",
+   "nombre": "Variador de frecuencia",
+   "usa_potencia": true
+  },
+  {
+   "codigo": "tablero",
+   "nombre": "Tablero eléctrico",
+   "usa_potencia": false
+  },
+  {
+   "codigo": "motor",
+   "nombre": "Motor eléctrico",
+   "usa_potencia": true
+  },
+  {
+   "codigo": "arrancador",
+   "nombre": "Arrancador suave",
+   "usa_potencia": true
+  },
+  {
+   "codigo": "plc",
+   "nombre": "Plc",
+   "usa_potencia": false
+  },
+  {
+   "codigo": "banco_condensadores",
+   "nombre": "Banco de condensadores",
+   "usa_potencia": false
+  }
+ ],
+ "rangos": [
+  {
+   "equipo": "variador",
+   "codigo": "R1",
+   "desde_kw": 0,
+   "hasta_kw": 15
+  },
+  {
+   "equipo": "variador",
+   "codigo": "R2",
+   "desde_kw": 15,
+   "hasta_kw": 45
+  },
+  {
+   "equipo": "variador",
+   "codigo": "R3",
+   "desde_kw": 45,
+   "hasta_kw": 75
+  },
+  {
+   "equipo": "variador",
+   "codigo": "R4",
+   "desde_kw": 75,
+   "hasta_kw": 132
+  },
+  {
+   "equipo": "variador",
+   "codigo": "R5",
+   "desde_kw": 132,
+   "hasta_kw": 250
+  },
+  {
+   "equipo": "motor",
+   "codigo": "R1",
+   "desde_kw": 0,
+   "hasta_kw": 15
+  },
+  {
+   "equipo": "motor",
+   "codigo": "R2",
+   "desde_kw": 15,
+   "hasta_kw": 45
+  },
+  {
+   "equipo": "motor",
+   "codigo": "R3",
+   "desde_kw": 45,
+   "hasta_kw": 75
+  },
+  {
+   "equipo": "motor",
+   "codigo": "R4",
+   "desde_kw": 75,
+   "hasta_kw": 132
+  },
+  {
+   "equipo": "motor",
+   "codigo": "R5",
+   "desde_kw": 132,
+   "hasta_kw": 250
+  },
+  {
+   "equipo": "arrancador",
+   "codigo": "R1",
+   "desde_kw": 0,
+   "hasta_kw": 15
+  },
+  {
+   "equipo": "arrancador",
+   "codigo": "R2",
+   "desde_kw": 15,
+   "hasta_kw": 45
+  },
+  {
+   "equipo": "arrancador",
+   "codigo": "R3",
+   "desde_kw": 45,
+   "hasta_kw": 75
+  },
+  {
+   "equipo": "arrancador",
+   "codigo": "R4",
+   "desde_kw": 75,
+   "hasta_kw": 132
+  }
+ ],
+ "servicios": [
+  {
+   "codigo": "preventivo",
+   "nombre": "Mantenimiento preventivo"
+  },
+  {
+   "codigo": "correctivo",
+   "nombre": "Mantenimiento correctivo"
+  },
+  {
+   "codigo": "diagnostico",
+   "nombre": "Diagnóstico técnico"
+  },
+  {
+   "codigo": "instalacion",
+   "nombre": "Instalación y puesta en marcha"
+  },
+  {
+   "codigo": "termografia",
+   "nombre": "Inspección termográfica"
+  }
+ ],
+ "tarifas": [
+  {
+   "id": "MP-VF-R1",
+   "equipo": "variador",
+   "servicio": "preventivo",
+   "rango": "R1",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA (0 A 15 KW)",
+   "precio": 480,
+   "costo": 300,
+   "horas": 3,
+   "incluye": [
+    "Despiece del variador de frecuencia",
+    "Limpieza y evaluación de tarjetas de control, potencia e inversora",
+    "Cambio de pasta térmica de semiconductores de potencia",
+    "Limpieza y lubricación de chasis y ventiladores",
+    "Armado y prueba de arranque con carga",
+    "Informe técnico con fotos y mediciones"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-VF-R2",
+   "equipo": "variador",
+   "servicio": "preventivo",
+   "rango": "R2",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA (15 A 45 KW)",
+   "precio": 1260,
+   "costo": 820,
+   "horas": 6,
+   "incluye": [
+    "Despiece del variador de frecuencia",
+    "Limpieza y evaluación de tarjetas de control, potencia e inversora",
+    "Cambio de pasta térmica de semiconductores de potencia",
+    "Limpieza y lubricación de chasis y ventiladores",
+    "Armado y prueba de arranque con carga",
+    "Informe técnico con fotos y mediciones"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-VF-R3",
+   "equipo": "variador",
+   "servicio": "preventivo",
+   "rango": "R3",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA (45 A 75 KW)",
+   "precio": 1420,
+   "costo": 920,
+   "horas": 7,
+   "incluye": [
+    "Despiece del variador de frecuencia",
+    "Limpieza y evaluación de tarjetas de control, potencia e inversora",
+    "Cambio de pasta térmica de semiconductores de potencia",
+    "Limpieza y lubricación de chasis y ventiladores",
+    "Armado y prueba de arranque con carga",
+    "Informe técnico con fotos y mediciones"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-VF-R4",
+   "equipo": "variador",
+   "servicio": "preventivo",
+   "rango": "R4",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA (75 A 132 KW)",
+   "precio": 1600,
+   "costo": 1040,
+   "horas": 8,
+   "incluye": [
+    "Despiece del variador de frecuencia",
+    "Limpieza y evaluación de tarjetas de control, potencia e inversora",
+    "Cambio de pasta térmica de semiconductores de potencia",
+    "Limpieza y lubricación de chasis y ventiladores",
+    "Armado y prueba de arranque con carga",
+    "Informe técnico con fotos y mediciones"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-VF-R5",
+   "equipo": "variador",
+   "servicio": "preventivo",
+   "rango": "R5",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA (132 A 250 KW)",
+   "precio": 2100,
+   "costo": 1370,
+   "horas": 10,
+   "incluye": [
+    "Despiece del variador de frecuencia",
+    "Limpieza y evaluación de tarjetas de control, potencia e inversora",
+    "Cambio de pasta térmica de semiconductores de potencia",
+    "Limpieza y lubricación de chasis y ventiladores",
+    "Armado y prueba de arranque con carga",
+    "Informe técnico con fotos y mediciones"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "CO-VF",
+   "equipo": "variador",
+   "servicio": "correctivo",
+   "rango": null,
+   "nombre": "MANTENIMIENTO CORRECTIVO DE VARIADOR DE FRECUENCIA",
+   "precio": 320,
+   "costo": 190,
+   "horas": 3,
+   "incluye": [
+    "Diagnóstico de la falla",
+    "Mano de obra de reparación (cambio de tiristor, IGBT, ventilador o condensador)",
+    "Prueba de arranque",
+    "Informe técnico",
+    "Repuestos se cotizan aparte según diagnóstico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "DG-VF",
+   "equipo": "variador",
+   "servicio": "diagnostico",
+   "rango": null,
+   "nombre": "DIAGNÓSTICO TÉCNICO DE VARIADOR DE FRECUENCIA",
+   "precio": 150,
+   "costo": 80,
+   "horas": 2,
+   "incluye": [
+    "Inspección y lectura del historial de fallas",
+    "Mediciones eléctricas de entrada y salida",
+    "Informe con causa probable y recomendación"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "IN-VF-R1",
+   "equipo": "variador",
+   "servicio": "instalacion",
+   "rango": "R1",
+   "nombre": "INSTALACIÓN Y PUESTA EN MARCHA DE VARIADOR DE FRECUENCIA (0 A 15 KW)",
+   "precio": 380,
+   "costo": 230,
+   "horas": 4,
+   "incluye": [
+    "Montaje mecánico del variador",
+    "Conexionado de potencia y control",
+    "Parametrización según placa del motor",
+    "Puesta en marcha y pruebas con carga",
+    "Capacitación breve al operador"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "IN-VF-R2",
+   "equipo": "variador",
+   "servicio": "instalacion",
+   "rango": "R2",
+   "nombre": "INSTALACIÓN Y PUESTA EN MARCHA DE VARIADOR DE FRECUENCIA (15 A 45 KW)",
+   "precio": 650,
+   "costo": 400,
+   "horas": 6,
+   "incluye": [
+    "Montaje mecánico del variador",
+    "Conexionado de potencia y control",
+    "Parametrización según placa del motor",
+    "Puesta en marcha y pruebas con carga",
+    "Capacitación breve al operador"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "IN-VF-R3",
+   "equipo": "variador",
+   "servicio": "instalacion",
+   "rango": "R3",
+   "nombre": "INSTALACIÓN Y PUESTA EN MARCHA DE VARIADOR DE FRECUENCIA (45 A 75 KW)",
+   "precio": 780,
+   "costo": 480,
+   "horas": 7,
+   "incluye": [
+    "Montaje mecánico del variador",
+    "Conexionado de potencia y control",
+    "Parametrización según placa del motor",
+    "Puesta en marcha y pruebas con carga",
+    "Capacitación breve al operador"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "IN-VF-R4",
+   "equipo": "variador",
+   "servicio": "instalacion",
+   "rango": "R4",
+   "nombre": "INSTALACIÓN Y PUESTA EN MARCHA DE VARIADOR DE FRECUENCIA (75 A 132 KW)",
+   "precio": 950,
+   "costo": 590,
+   "horas": 8,
+   "incluye": [
+    "Montaje mecánico del variador",
+    "Conexionado de potencia y control",
+    "Parametrización según placa del motor",
+    "Puesta en marcha y pruebas con carga",
+    "Capacitación breve al operador"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "IN-VF-R5",
+   "equipo": "variador",
+   "servicio": "instalacion",
+   "rango": "R5",
+   "nombre": "INSTALACIÓN Y PUESTA EN MARCHA DE VARIADOR DE FRECUENCIA (132 A 250 KW)",
+   "precio": 1300,
+   "costo": 820,
+   "horas": 10,
+   "incluye": [
+    "Montaje mecánico del variador",
+    "Conexionado de potencia y control",
+    "Parametrización según placa del motor",
+    "Puesta en marcha y pruebas con carga",
+    "Capacitación breve al operador"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-TAB",
+   "equipo": "tablero",
+   "servicio": "preventivo",
+   "rango": null,
+   "nombre": "MANTENIMIENTO PREVENTIVO DE TABLERO ELÉCTRICO",
+   "precio": 250,
+   "costo": 150,
+   "horas": 3,
+   "incluye": [
+    "Limpieza general con solvente dieléctrico",
+    "Limpieza de puntos de conexión",
+    "Ajuste de pernos de borneras y componentes",
+    "Cambio de terminales deteriorados",
+    "Revisión de seteo de protecciones",
+    "Cambio de filtros de ventiladores del tablero"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "CO-TAB",
+   "equipo": "tablero",
+   "servicio": "correctivo",
+   "rango": null,
+   "nombre": "MANTENIMIENTO CORRECTIVO DE TABLERO ELÉCTRICO",
+   "precio": 280,
+   "costo": 170,
+   "horas": 3,
+   "incluye": [
+    "Diagnóstico de la falla",
+    "Mano de obra de reparación",
+    "Pruebas de funcionamiento",
+    "Repuestos se cotizan aparte"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "TG-TAB",
+   "equipo": "tablero",
+   "servicio": "termografia",
+   "rango": null,
+   "nombre": "INSPECCIÓN TERMOGRÁFICA DE TABLERO ELÉCTRICO",
+   "precio": 180,
+   "costo": 90,
+   "horas": 2,
+   "incluye": [
+    "Inspección termográfica con cámara calibrada",
+    "Detección de puntos calientes",
+    "Informe con imágenes térmicas y prioridades"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-MOT-R1",
+   "equipo": "motor",
+   "servicio": "preventivo",
+   "rango": "R1",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE MOTOR ELÉCTRICO (0 A 15 KW)",
+   "precio": 220,
+   "costo": 130,
+   "horas": 2,
+   "incluye": [
+    "Medición de aislamiento (megado)",
+    "Limpieza exterior y de ventilación",
+    "Revisión de rodamientos y vibraciones",
+    "Ajuste de borneras",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-MOT-R2",
+   "equipo": "motor",
+   "servicio": "preventivo",
+   "rango": "R2",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE MOTOR ELÉCTRICO (15 A 45 KW)",
+   "precio": 420,
+   "costo": 260,
+   "horas": 3,
+   "incluye": [
+    "Medición de aislamiento (megado)",
+    "Limpieza exterior y de ventilación",
+    "Revisión de rodamientos y vibraciones",
+    "Ajuste de borneras",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-MOT-R3",
+   "equipo": "motor",
+   "servicio": "preventivo",
+   "rango": "R3",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE MOTOR ELÉCTRICO (45 A 75 KW)",
+   "precio": 560,
+   "costo": 350,
+   "horas": 4,
+   "incluye": [
+    "Medición de aislamiento (megado)",
+    "Limpieza exterior y de ventilación",
+    "Revisión de rodamientos y vibraciones",
+    "Ajuste de borneras",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-MOT-R4",
+   "equipo": "motor",
+   "servicio": "preventivo",
+   "rango": "R4",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE MOTOR ELÉCTRICO (75 A 132 KW)",
+   "precio": 720,
+   "costo": 450,
+   "horas": 5,
+   "incluye": [
+    "Medición de aislamiento (megado)",
+    "Limpieza exterior y de ventilación",
+    "Revisión de rodamientos y vibraciones",
+    "Ajuste de borneras",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-MOT-R5",
+   "equipo": "motor",
+   "servicio": "preventivo",
+   "rango": "R5",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE MOTOR ELÉCTRICO (132 A 250 KW)",
+   "precio": 980,
+   "costo": 620,
+   "horas": 6,
+   "incluye": [
+    "Medición de aislamiento (megado)",
+    "Limpieza exterior y de ventilación",
+    "Revisión de rodamientos y vibraciones",
+    "Ajuste de borneras",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "DG-MOT",
+   "equipo": "motor",
+   "servicio": "diagnostico",
+   "rango": null,
+   "nombre": "DIAGNÓSTICO TÉCNICO DE MOTOR ELÉCTRICO",
+   "precio": 120,
+   "costo": 60,
+   "horas": 2,
+   "incluye": [
+    "Medición de aislamiento y resistencias",
+    "Análisis de vibración básico",
+    "Informe con recomendación"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-ARR-R1",
+   "equipo": "arrancador",
+   "servicio": "preventivo",
+   "rango": "R1",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE ARRANCADOR SUAVE (0 A 15 KW)",
+   "precio": 260,
+   "costo": 160,
+   "horas": 2,
+   "incluye": [
+    "Limpieza de tarjeta y disipador",
+    "Revisión de tiristores y bypass",
+    "Ajuste de conexiones",
+    "Prueba de arranque",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-ARR-R2",
+   "equipo": "arrancador",
+   "servicio": "preventivo",
+   "rango": "R2",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE ARRANCADOR SUAVE (15 A 45 KW)",
+   "precio": 380,
+   "costo": 235,
+   "horas": 3,
+   "incluye": [
+    "Limpieza de tarjeta y disipador",
+    "Revisión de tiristores y bypass",
+    "Ajuste de conexiones",
+    "Prueba de arranque",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-ARR-R3",
+   "equipo": "arrancador",
+   "servicio": "preventivo",
+   "rango": "R3",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE ARRANCADOR SUAVE (45 A 75 KW)",
+   "precio": 460,
+   "costo": 285,
+   "horas": 4,
+   "incluye": [
+    "Limpieza de tarjeta y disipador",
+    "Revisión de tiristores y bypass",
+    "Ajuste de conexiones",
+    "Prueba de arranque",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-ARR-R4",
+   "equipo": "arrancador",
+   "servicio": "preventivo",
+   "rango": "R4",
+   "nombre": "MANTENIMIENTO PREVENTIVO DE ARRANCADOR SUAVE (75 A 132 KW)",
+   "precio": 560,
+   "costo": 350,
+   "horas": 5,
+   "incluye": [
+    "Limpieza de tarjeta y disipador",
+    "Revisión de tiristores y bypass",
+    "Ajuste de conexiones",
+    "Prueba de arranque",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-PLC",
+   "equipo": "plc",
+   "servicio": "preventivo",
+   "rango": null,
+   "nombre": "MANTENIMIENTO PREVENTIVO DE PLC",
+   "precio": 300,
+   "costo": 180,
+   "horas": 3,
+   "incluye": [
+    "Respaldo del programa",
+    "Limpieza de módulos y fuente",
+    "Revisión de entradas y salidas",
+    "Verificación de batería y comunicaciones",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "DG-PLC",
+   "equipo": "plc",
+   "servicio": "diagnostico",
+   "rango": null,
+   "nombre": "DIAGNÓSTICO TÉCNICO DE PLC",
+   "precio": 200,
+   "costo": 110,
+   "horas": 2,
+   "incluye": [
+    "Conexión y lectura de diagnóstico del PLC",
+    "Revisión de lógica asociada a la falla",
+    "Informe con recomendación"
+   ],
+   "requiere_revision": false
+  },
+  {
+   "id": "MP-BC",
+   "equipo": "banco_condensadores",
+   "servicio": "preventivo",
+   "rango": null,
+   "nombre": "MANTENIMIENTO PREVENTIVO DE BANCO DE CONDENSADORES",
+   "precio": 340,
+   "costo": 210,
+   "horas": 4,
+   "incluye": [
+    "Medición de capacitancia por paso",
+    "Revisión de contactores y fusibles",
+    "Limpieza y ajuste de conexiones",
+    "Verificación del regulador de factor de potencia",
+    "Informe técnico"
+   ],
+   "requiere_revision": false
+  }
+ ],
+ "repuestos": [
+  {
+   "codigo": "RP-TIR",
+   "nombre": "Tiristor de potencia",
+   "equipo": "variador",
+   "precio": 145,
+   "costo": 95
+  },
+  {
+   "codigo": "RP-IGBT",
+   "nombre": "Módulo IGBT",
+   "equipo": "variador",
+   "precio": 420,
+   "costo": 290
+  },
+  {
+   "codigo": "RP-VENT",
+   "nombre": "Ventilador de disipador",
+   "equipo": "variador",
+   "precio": 65,
+   "costo": 38
+  },
+  {
+   "codigo": "RP-CDC",
+   "nombre": "Condensador de bus DC",
+   "equipo": "variador",
+   "precio": 110,
+   "costo": 70
+  },
+  {
+   "codigo": "RP-TERM",
+   "nombre": "Juego de terminales y borneras",
+   "equipo": "tablero",
+   "precio": 45,
+   "costo": 25
+  },
+  {
+   "codigo": "RP-FILT",
+   "nombre": "Filtro de ventilación de tablero",
+   "equipo": "tablero",
+   "precio": 18,
+   "costo": 9
+  }
+ ],
+ "zonas": [
+  {
+   "ciudad": "guadalupe",
+   "provincia": "Pacasmayo",
+   "distancia_km": 0,
+   "traslado_usd": 0,
+   "cobertura": true
+  },
+  {
+   "ciudad": "pacasmayo",
+   "provincia": "Pacasmayo",
+   "distancia_km": 20,
+   "traslado_usd": 0,
+   "cobertura": true
+  },
+  {
+   "ciudad": "chepén",
+   "provincia": "Chepén",
+   "distancia_km": 25,
+   "traslado_usd": 0,
+   "cobertura": true
+  },
+  {
+   "ciudad": "trujillo",
+   "provincia": "Trujillo",
+   "distancia_km": 120,
+   "traslado_usd": 90,
+   "cobertura": true
+  },
+  {
+   "ciudad": "chiclayo",
+   "provincia": "Chiclayo",
+   "distancia_km": 110,
+   "traslado_usd": 85,
+   "cobertura": true
+  },
+  {
+   "ciudad": "cajamarca",
+   "provincia": "Cajamarca",
+   "distancia_km": 230,
+   "traslado_usd": 180,
+   "cobertura": true
+  },
+  {
+   "ciudad": "piura",
+   "provincia": "Piura",
+   "distancia_km": 330,
+   "traslado_usd": 250,
+   "cobertura": true
+  },
+  {
+   "ciudad": "lima",
+   "provincia": "Lima",
+   "distancia_km": 650,
+   "traslado_usd": 0,
+   "cobertura": false
+  },
+  {
+   "ciudad": "arequipa",
+   "provincia": "Arequipa",
+   "distancia_km": 1650,
+   "traslado_usd": 0,
+   "cobertura": false
+  }
+ ],
+ "recargos": [
+  {
+   "codigo": "URGENCIA",
+   "nombre": "Recargo por atención urgente (24 h)",
+   "porcentaje": "0.30",
+   "palabras": [
+    "urgente",
+    "urgencia",
+    "emergencia",
+    "parada de planta",
+    "lo antes posible",
+    "hoy mismo"
+   ]
+  },
+  {
+   "codigo": "FUERA_HORARIO",
+   "nombre": "Recargo por trabajo fuera de horario",
+   "porcentaje": "0.25",
+   "palabras": [
+    "fin de semana",
+    "nocturno",
+    "de noche",
+    "domingo",
+    "feriado"
+   ]
+  },
+  {
+   "codigo": "ALTURA",
+   "nombre": "Recargo por trabajo en altura o espacio confinado",
+   "porcentaje": "0.15",
+   "palabras": [
+    "en altura",
+    "espacio confinado"
+   ]
+  }
+ ],
+ "descuentos": [
+  {
+   "codigo": "VOLUMEN_3",
+   "nombre": "Descuento por volumen (3 a 5 equipos)",
+   "porcentaje": "0.05",
+   "min_unidades": 3,
+   "max_unidades": 5,
+   "condicion": "volumen"
+  },
+  {
+   "codigo": "VOLUMEN_6",
+   "nombre": "Descuento por volumen (6 o más equipos)",
+   "porcentaje": "0.10",
+   "min_unidades": 6,
+   "max_unidades": null,
+   "condicion": "volumen"
+  },
+  {
+   "codigo": "FRECUENTE",
+   "nombre": "Descuento por cliente frecuente",
+   "porcentaje": "0.05",
+   "min_unidades": 1,
+   "max_unidades": null,
+   "condicion": "cliente_frecuente"
+  }
+ ],
+ "clientes": [
+  {
+   "ruc": "20610000001",
+   "razon_social": "Agroindustrial Valle Demo S.A.C.",
+   "correos": [
+    "compras1@example.com"
+   ],
+   "ciudad": "guadalupe",
+   "segmento": "agroindustria",
+   "aceptadas": 5
+  },
+  {
+   "ruc": "20610000002",
+   "razon_social": "Molinos del Norte Ficticio S.A.C.",
+   "correos": [
+    "compras2@example.com"
+   ],
+   "ciudad": "pacasmayo",
+   "segmento": "molinera",
+   "aceptadas": 3
+  },
+  {
+   "ruc": "20610000003",
+   "razon_social": "Pesquera Costa Prueba S.A.C.",
+   "correos": [
+    "compras3@example.com"
+   ],
+   "ciudad": "chiclayo",
+   "segmento": "pesquera",
+   "aceptadas": 1
+  },
+  {
+   "ruc": "20610000004",
+   "razon_social": "Azucarera Ejemplo S.A.A.",
+   "correos": [
+    "compras4@example.com"
+   ],
+   "ciudad": "trujillo",
+   "segmento": "azucarera",
+   "aceptadas": 4
+  },
+  {
+   "ruc": "20610000005",
+   "razon_social": "Minera Andina Demo S.A.C.",
+   "correos": [
+    "compras5@example.com"
+   ],
+   "ciudad": "cajamarca",
+   "segmento": "minera",
+   "aceptadas": 0
+  },
+  {
+   "ruc": "20610000006",
+   "razon_social": "Textil Prueba S.A.C.",
+   "correos": [
+    "compras6@example.com"
+   ],
+   "ciudad": "trujillo",
+   "segmento": "textil",
+   "aceptadas": 2
+  },
+  {
+   "ruc": "20610000007",
+   "razon_social": "Arrocera Chepén Ficticia S.R.L.",
+   "correos": [
+    "compras7@example.com"
+   ],
+   "ciudad": "chepén",
+   "segmento": "arrocera",
+   "aceptadas": 6
+  },
+  {
+   "ruc": "20610000008",
+   "razon_social": "Cementos Demo S.A.A.",
+   "correos": [
+    "compras8@example.com"
+   ],
+   "ciudad": "pacasmayo",
+   "segmento": "industria",
+   "aceptadas": 1
+  },
+  {
+   "ruc": "20610000009",
+   "razon_social": "Avícola Norte Prueba S.A.C.",
+   "correos": [
+    "compras9@example.com"
+   ],
+   "ciudad": "chiclayo",
+   "segmento": "avícola",
+   "aceptadas": 0
+  },
+  {
+   "ruc": "20610000010",
+   "razon_social": "Envases Ejemplo S.A.C.",
+   "correos": [
+    "compras10@example.com"
+   ],
+   "ciudad": "piura",
+   "segmento": "industria",
+   "aceptadas": 2
+  }
+ ],
+ "tecnicos": [
+  {
+   "codigo": "T01",
+   "nombre": "Técnico Demo 1 (variadores)",
+   "correo": "tecnico1@example.com",
+   "zona": "guadalupe",
+   "especialidades": [
+    "variador",
+    "arrancador",
+    "plc"
+   ]
+  },
+  {
+   "codigo": "T02",
+   "nombre": "Técnico Demo 2 (tableros)",
+   "correo": "tecnico2@example.com",
+   "zona": "guadalupe",
+   "especialidades": [
+    "tablero",
+    "banco_condensadores",
+    "termografia"
+   ]
+  },
+  {
+   "codigo": "T03",
+   "nombre": "Técnico Demo 3 (motores)",
+   "correo": "tecnico3@example.com",
+   "zona": "trujillo",
+   "especialidades": [
+    "motor",
+    "variador"
+   ]
+  },
+  {
+   "codigo": "T04",
+   "nombre": "Técnico Demo 4 (general)",
+   "correo": "tecnico4@example.com",
+   "zona": "chiclayo",
+   "especialidades": [
+    "variador",
+    "tablero",
+    "motor",
+    "plc"
+   ]
+  }
+ ]
+}

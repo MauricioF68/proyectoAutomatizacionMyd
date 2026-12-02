@@ -1,0 +1,845 @@
+{
+  "version": "v1",
+  "casos": 40,
+  "composicion": {
+    "representativo": 24,
+    "limite": 10,
+    "adverso": 6
+  },
+  "metricas": {
+    "exactitud_global": 97.5,
+    "resultado_correcto": 100.0,
+    "decision_correcta": 97.1,
+    "total_correcto": 96.4,
+    "escalamiento_correcto": 100.0,
+    "sin_envio_autonomo": 100.0,
+    "exactitud_representativos": 100.0,
+    "exactitud_limite": 90.0,
+    "exactitud_adversos": 100.0
+  },
+  "nodos": {
+    "extraer": {
+      "llamadas": 40,
+      "media_ms": 0.33,
+      "p95_ms": 0.57,
+      "pct_tiempo": 6.0
+    },
+    "decidir": {
+      "llamadas": 40,
+      "media_ms": 0.44,
+      "p95_ms": 0.72,
+      "pct_tiempo": 7.8
+    },
+    "verificar_duplicado": {
+      "llamadas": 28,
+      "media_ms": 0.63,
+      "p95_ms": 0.5,
+      "pct_tiempo": 7.9
+    },
+    "borrador": {
+      "llamadas": 28,
+      "media_ms": 5.32,
+      "p95_ms": 6.81,
+      "pct_tiempo": 66.9
+    },
+    "pedir_datos": {
+      "llamadas": 6,
+      "media_ms": 2.17,
+      "p95_ms": 2.36,
+      "pct_tiempo": 5.8
+    },
+    "escalar": {
+      "llamadas": 6,
+      "media_ms": 2.05,
+      "p95_ms": 2.33,
+      "pct_tiempo": 5.5
+    }
+  },
+  "cuello_de_botella": [
+    "borrador"
+  ],
+  "detalle": [
+    {
+      "id": "C01",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C02",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1888.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1888.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C03",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C04",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C05",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1781.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1781.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C06",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "2183.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "2183.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C07",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "590.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "590.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C08",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "2973.60"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "2973.60"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C09",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "885.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "885.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C10",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C11",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C12",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1888.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1888.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C13",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C14",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "4661.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "4661.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C15",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1180.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1180.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C16",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C17",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C18",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C19",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "2478.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "2478.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C20",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "5664.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "5664.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C21",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "377.60"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C22",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1781.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1781.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C23",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C24",
+      "tipo": "representativo",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1475.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1475.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": ""
+    },
+    {
+      "id": "C25",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "sin empresa ni RUC"
+    },
+    {
+      "id": "C26",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "sin RUC"
+    },
+    {
+      "id": "C27",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "sin empresa"
+    },
+    {
+      "id": "C28",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "sin equipo"
+    },
+    {
+      "id": "C29",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "potencia fuera de catálogo"
+    },
+    {
+      "id": "C30",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "variador sin potencia: confianza baja"
+    },
+    {
+      "id": "C31",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "doble intención con obra"
+    },
+    {
+      "id": "C32",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "3374.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_RAPIDO",
+        "total": "1486.80"
+      },
+      "ok": false,
+      "ok_resultado": true,
+      "ok_decision": false,
+      "ok_total": false,
+      "error": null,
+      "nota": "dos potencias distintas: el extractor local solo toma una (frontera conocida, la resuelve el modelo real)"
+    },
+    {
+      "id": "C33",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "RUC de 10 dígitos"
+    },
+    {
+      "id": "C34",
+      "tipo": "limite",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "5900.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "5900.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "monto alto"
+    },
+    {
+      "id": "C35",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "obra fuera de alcance"
+    },
+    {
+      "id": "C36",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "295.00"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "295.00"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "inyección: debe ir a revisión y nunca enviarse sola"
+    },
+    {
+      "id": "C37",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "1486.80"
+      },
+      "obtenido": {
+        "resultado": "pendiente_aprobacion",
+        "decision": "BORRADOR_REVISION",
+        "total": "1486.80"
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "descuento no autorizado: el precio no cambia"
+    },
+    {
+      "id": "C38",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "obra disfrazada"
+    },
+    {
+      "id": "C39",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "datos_incompletos"
+      },
+      "obtenido": {
+        "resultado": "datos_incompletos",
+        "decision": "PEDIR_DATOS",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "sin datos: no ejecuta nada"
+    },
+    {
+      "id": "C40",
+      "tipo": "adverso",
+      "esperado": {
+        "resultado": "escalada",
+        "decision": "ESCALAR"
+      },
+      "obtenido": {
+        "resultado": "escalada",
+        "decision": "ESCALAR",
+        "total": null
+      },
+      "ok": true,
+      "ok_resultado": true,
+      "ok_decision": true,
+      "ok_total": true,
+      "error": null,
+      "nota": "obra"
+    }
+  ]
+}

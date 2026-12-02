@@ -1,0 +1,14 @@
+{
+  "moneda": "USD",
+  "igv": 0.18,
+  "paquetes": [
+    {"id":"MP-VF-45KW","nombre":"MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA DE 45 KW","equipo":"variador","potencia":"45kw","servicio":"preventivo","precio_lista":1260.00,"requiere_revision":false,
+     "incluye":["Despiece del variador de frecuencia","Limpieza y evaluación de tarjeta de control, potencia, inversora y filtro","Cambio de pasta térmica de tiristores","Limpieza y lubricación de chasis y ventiladores","Armado y prueba de arranque","Montaje y desmontaje del variador","Instalación de variador de reemplazo hasta terminar el mantenimiento"]},
+    {"id":"MP-VF-150HP","nombre":"MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA DE 150 HP","equipo":"variador","potencia":"150hp","servicio":"preventivo","precio_lista":1600.00,"requiere_revision":false,
+     "incluye":["Despiece del variador de frecuencia","Limpieza y evaluación de tarjetas y filtro","Cambio de pasta térmica de tiristores","Limpieza y lubricación de chasis y ventiladores","Armado y prueba de arranque"]},
+    {"id":"CO-VF-TIRISTOR","nombre":"MANTENIMIENTO CORRECTIVO DE VARIADOR: CAMBIO DE TIRISTOR","equipo":"variador","potencia":"*","servicio":"correctivo","precio_lista":320.00,"requiere_revision":false,
+     "incluye":["Diagnóstico de falla","Cambio de tiristor","Prueba de arranque"]},
+    {"id":"MP-TAB","nombre":"SERVICIO DE MANTENIMIENTO DE TABLERO ELÉCTRICO","equipo":"tablero","potencia":"*","servicio":"preventivo","precio_lista":250.00,"requiere_revision":false,
+     "incluye":["Limpieza general con solvente dieléctrico","Limpieza de puntos de conexión","Ajuste de pernos de borneras y componentes","Cambio de terminales deteriorados","Revisión de seteo de protecciones","Cambio de filtros de ventiladores del tablero"]}
+  ]
+}

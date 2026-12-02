@@ -1,0 +1,9 @@
+/* Colores de series de los gráficos (orden categórico fijo: 1 azul, 2 naranja). Validados para claro y oscuro. */
+:root {
+  --serie-1: #2a78d6;
+  --serie-2: #eb6834;
+}
+[data-mantine-color-scheme="dark"] {
+  --serie-1: #3987e5;
+  --serie-2: #d95926;
+}

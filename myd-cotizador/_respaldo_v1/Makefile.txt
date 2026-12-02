@@ -1,0 +1,6 @@
+test:
+	python -m pytest -q
+demo:
+	streamlit run app.py
+bpmn:
+	python bpmn/generar_bpmn.py

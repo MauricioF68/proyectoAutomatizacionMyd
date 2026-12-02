@@ -1,0 +1,53 @@
+{
+  "cotizaciones": {
+    "DT-26-198": {
+      "empresa": "Cliente Agro S.A.C.",
+      "ruc": "20000000001",
+      "clave": "20000000001|tablero-None-preventivo,variador-45kw-preventivo",
+      "lineas": [
+        {
+          "id": "MP-VF-45KW",
+          "nombre": "MANTENIMIENTO PREVENTIVO DE VARIADOR DE FRECUENCIA DE 45 KW",
+          "incluye": [
+            "Despiece del variador de frecuencia",
+            "Limpieza y evaluación de tarjeta de control, potencia, inversora y filtro",
+            "Cambio de pasta térmica de tiristores",
+            "Limpieza y lubricación de chasis y ventiladores",
+            "Armado y prueba de arranque",
+            "Montaje y desmontaje del variador",
+            "Instalación de variador de reemplazo hasta terminar el mantenimiento"
+          ],
+          "cantidad": 1,
+          "precio_lista": 1260.0,
+          "precio_venta": 1260.0
+        },
+        {
+          "id": "MP-TAB",
+          "nombre": "SERVICIO DE MANTENIMIENTO DE TABLERO ELÉCTRICO",
+          "incluye": [
+            "Limpieza general con solvente dieléctrico",
+            "Limpieza de puntos de conexión",
+            "Ajuste de pernos de borneras y componentes",
+            "Cambio de terminales deteriorados",
+            "Revisión de seteo de protecciones",
+            "Cambio de filtros de ventiladores del tablero"
+          ],
+          "cantidad": 1,
+          "precio_lista": 250.0,
+          "precio_venta": 250.0
+        }
+      ],
+      "totales": {
+        "subtotal": "1510.00",
+        "igv": "271.80",
+        "total": "1781.80"
+      },
+      "estado": "aprobada_cliente",
+      "alertas": [],
+      "fecha": "2026-10-17",
+      "aprobador": "administrador",
+      "oc": "OC-0001",
+      "agenda": "2026-11-03"
+    }
+  }
+}

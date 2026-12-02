@@ -1,0 +1,20 @@
+{
+  "_nota": "SUPUESTOS ILUSTRATIVOS. Reemplazar cada valor con la medición real de MYD (línea base) y las tarifas vigentes.",
+  "cotizaciones_mes": 60,
+  "minutos_manual_por_cotizacion": 60,
+  "minutos_con_agentes_por_cotizacion": 10,
+  "costo_hora_usd": 9.0,
+  "retrabajos_mes": 6,
+  "horas_por_retrabajo": 1.5,
+  "factor_recuperacion": 0.5,
+  "tokens_entrada_por_cotizacion": 2500,
+  "tokens_salida_por_cotizacion": 400,
+  "precio_millon_tokens_entrada_usd": 0.30,
+  "precio_millon_tokens_salida_usd": 2.50,
+  "nube_fija_mes_usd": 25.0,
+  "implementacion_horas": 280,
+  "operacion_horas_mes": 5,
+  "soporte_y_finops_anual_usd": 300.0,
+  "tasa_descuento": 0.12,
+  "anios": 3
+}

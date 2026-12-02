@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+salida/
+evals/resultados/*.json
+!evals/resultados/v1.json
+!evals/resultados/v2.json
+# Credenciales de Google y token OAuth: NUNCA al repositorio
+secretos/
+credentials.json
+token.json
+# Interfaz web
+web/node_modules/
+web/dist/
+*.xlsx
+*.xls
+.bedrock_agentcore.yaml

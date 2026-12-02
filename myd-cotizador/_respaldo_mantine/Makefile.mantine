@@ -1,0 +1,18 @@
+# En Windows sin make: ejecutar los comandos de cada regla directamente.
+test:
+	python -m pytest -q
+evals:
+	python evals/run_evals.py --version v1
+demo:
+	streamlit run app.py
+mcp:
+	python -m myd.mcp_server
+bpmn:
+	python bpmn/generar_bpmn.py
+api:
+	python -m uvicorn myd.api.main:app --app-dir src --env-file .env --port 8000 --reload
+web:
+	cd web && npm run dev
+lint:
+	ruff check src tests evals app.py
+.PHONY: test evals demo mcp bpmn lint api web

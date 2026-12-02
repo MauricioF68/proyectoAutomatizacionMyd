@@ -1,0 +1,2 @@
+{"hooks":{"PreToolUse":[{"matcher":"Edit|Write","hooks":[{"type":"command","command":".claude/hooks/proteger.sh \"$CLAUDE_FILE_PATHS\""}]}],
+"PostToolUse":[{"matcher":"Edit|Write","hooks":[{"type":"command","command":".claude/hooks/verificar_python.sh \"$CLAUDE_FILE_PATHS\""}]}]}}
